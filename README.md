@@ -11,4 +11,3 @@ Clients should validate `schemaVersion`, fetch the catalog from the repository's
 ## Consumers
 
 - FFGS loads this catalog into Google Apps Script Properties.
-- FFEX and other clients can read the same JSON and keep their own local cache.
