@@ -1,6 +1,6 @@
 # Finance Functions for X Core
 
-Shared, platform-neutral resources for the Finance Functions clients, including Finance Functions for Google Sheets (FFGS), Finance Functions for Excel (FFEX), and future integrations.
+Shared, platform-neutral resources for the Finance Functions clients, including Finance Functions for Google Sheets (FFGS) and future integrations.
 
 ## Endpoint catalog
 
